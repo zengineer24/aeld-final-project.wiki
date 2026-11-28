@@ -28,7 +28,8 @@ MQTT and device tree configuration will be discussed in the current course and u
 While the project won't directly share source code, the circular buffer and kernel drivers codebases from previous courses will be referenced for code structure and general logic.
 
 # Source Code Organization
-All source code will be accessible from the [Final Project Repository](https://github.com/zengineer24/aeld-final-project)
+Source code will be accessible from the [Final Project Repository](https://github.com/zengineer24/aeld-final-project)
+Yocto repository setup can be accessed from [Final Project Yocto](https://github.com/zengineer24/aeld-final-project-yocto/tree/main)
 
 # Schedule Page
 [Project Schedule](https://github.com/users/zengineer24/projects/3/views/1?sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=430085212)
