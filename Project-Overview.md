@@ -1,10 +1,10 @@
 # Overview
-The goal of this project is to create an embedded system which can monitor its surroundings and interface with smart home controls. This project will focus on wifi-based occupancy sensing and ambient indoor temperature sensing. While beyond the scope of this project, a practical application could be to combine the data from the two sensors to automatically turn the home's air-conditioning on or off depending on if there is an occupant in the house.
+The goal of this project is to create an embedded system which can monitor its surroundings and interface with smart home controls. This project will focus on wifi-based occupancy sensing. While beyond the scope of this project, a practical application could be to combine the data with a temperature sensor to automatically turn the home's air-conditioning on or off depending on if there is an occupant in the house.
 
 In designing this project the use of PIR sensors was considered however, they must maintain a line of sight in order to provide accurate results. A channel state information (CSI) mapping implementation was also considered. This method would likely have produced significantly better results and been able to track occupants in specific rooms, however, the implementation would have been quite complex and less focused on embedded system design, a primary goal of this project. This is why a received signal strength indicator (RSSI) implementation was chosen. It balances project complexity with system functionality.
 
 
-<img width="672" height="361" alt="System_diagram" src="https://github.com/user-attachments/assets/21270c2a-9b5a-4994-bfdc-963fc86a0d21" />
+<img width="672" height="300" alt="Final_project" src="https://github.com/user-attachments/assets/1f155271-1c9a-47bc-9c1a-2ab4e28ffdfc" />
 
 
 # Target Build System
@@ -18,14 +18,16 @@ The project design will make use of two raspberry pi single board computers. One
 
 [Yocto](https://github.com/yoctoproject/meta-yocto): Default GPLv2 unless explicitly stated
 
+[Paho MQTT C](https://github.com/eclipse-paho/paho.mqtt.c): Eclipse Public License
+
 # Previously Discussed Content
-This project will use a circular buffer, kernel driver module, and the yocto build system which are concepts learned from previous courses.
+This project will use a circular buffer and the yocto build system which are concepts learned from previous courses.
 
 # New Content
-MQTT and device tree configuration will be discussed in the current course and used in the project
+MQTT will be discussed in the current course and used in the project
 
 # Shared Material
-While the project won't directly share source code, the circular buffer and kernel drivers codebases from previous courses will be referenced for code structure and general logic.
+While the project won't directly share source code, the circular buffer and kernel driver codebases from previous courses will be referenced for code structure and general logic.
 
 # Source Code Organization
 Source code will be accessible from the [Final Project Repository](https://github.com/zengineer24/aeld-final-project)
