@@ -35,3 +35,6 @@ Yocto repository setup can be accessed from [Final Project Yocto](https://github
 
 # Schedule Page
 [Project Schedule](https://github.com/users/zengineer24/projects/3/views/1?sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=430085212)
+
+# Student Video Demos
+[Zachary](https://github.com/zengineer24/aeld-final-project/wiki/Zachary's-Final-Project-Video)
